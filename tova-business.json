@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-11-27T01:30:58.424Z",
+  "slug": "oliveandrocco",
+  "name": "Olive & Rocco",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Beauty salons & nails",
+    "niche": "beauty salons & nails",
+    "group": "Beauty & wellness"
+  },
+  "contact": {
+    "phone": "+6433544994",
+    "email": "oliveandrocco@gmail.com",
+    "address": "shop 6/485 Papanui Rd, Christchurch"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/349840038862013",
+    "instagram": "https://www.instagram.com/oliveandroccohair"
+  },
+  "about": {
+    "overview": "Hi I'm Courtenay. I have been the Owner /Operator of Olive & Rocco Hair since April 2018.",
+    "tagline": "Home",
+    "services": [
+      "Our Doors Are Open",
+      "Vincent van Gogh",
+      "Womens Cut & Blow Wave",
+      "Shampoo and Blow Wave",
+      "Mens Cut",
+      "Childs Cut ( 0 - 12 years)"
+    ]
+  },
+  "before": {
+    "url": "http://www.oliveandrocco.co.nz/",
+    "domain": "oliveandrocco.co.nz",
+    "finalUrl": "https://www.oliveandrocco.co.nz/",
+    "title": "Home",
+    "pages": 8,
+    "score": 49,
+    "assessedAt": "2026-11-26T13:23:48.032Z",
+    "issues": [
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "stale-copyright",
+        "title": "Looks out of date",
+        "evidence": "Footer copyright reads 2020, 6 years ago."
+      },
+      {
+        "id": "weak-title",
+        "title": "Weak or missing page title",
+        "evidence": "Title is just \"Home\"."
+      },
+      {
+        "id": "no-meta-desc",
+        "title": "No search description",
+        "evidence": "No meta description, so Google chooses random page text for search results."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/olive-rocco/",
+    "repoUrl": "https://github.com/tova-studio/olive-rocco",
+    "generator": "claude",
+    "accent": "#116dff",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-11-27T01:30:58.424Z"
+  }
+}
